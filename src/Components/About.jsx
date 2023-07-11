@@ -15,7 +15,7 @@ const About = () => {
         <div className="aboutBox">
           <div className="about_leftBox">
             <h1 style={{ fontSize: "1.5rem" }}>
-              Hi, 👋 I am <h3 className="about_box_h3">Nitin Sharma</h3>
+              Hi, 👋 I am <h3 className="about_box_h3">Nitin Sharma_</h3>
             </h1>
 
             <p style={{ fontWeight: 600, fontSize: "1.3rem" }}>
@@ -113,7 +113,11 @@ const About = () => {
               <span className="DescriptionSpanTag">Javascript</span>,{" "}
               <span className="DescriptionSpanTag">REACT</span>,{" "}
               <span className="DescriptionSpanTag">Redux</span>,
-              <span className="DescriptionSpanTag"> Chakra-Ui</span> and i make
+              <span className="DescriptionSpanTag"> Chakra-Ui</span>,
+              <span className="DescriptionSpanTag"> TailwindCSS</span>,
+              <span className="DescriptionSpanTag"> Nodejs</span>,
+              <span className="DescriptionSpanTag"> ExpressJS</span> and
+              <span className="DescriptionSpanTag"> MongoDB</span> i make
               user-friendly websites. Passionate Web Developer with skills in
               the MERN stack.I'm skilful in problem-solving and building new
               things using technology. I look forward to joining a company where
