@@ -30,19 +30,11 @@ const Contact = () => {
               <h1>Twitter</h1>
               <p>You can contact me on Twitter</p>
               <a
-                href="https://twitter.com/ignitinsharma"
+                href="https://twitter.com/nitinbatman_"
                 rel="noreferrer"
                 target="_blank"
               >
-                <p>@ignitinsharma</p>
-              </a>
-            </div>
-            <div>
-              <PhoneIcon fontSize="large" />
-              <h1>Phone</h1>
-              <p>My Phone Number</p>
-              <a href="tel:+919034759540" rel="noreferrer" target="_blank">
-                <p>+91-9034759540</p>
+                <p>@nitinbatman_</p>
               </a>
             </div>
             <div>
