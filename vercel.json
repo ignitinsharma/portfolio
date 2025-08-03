@@ -1,0 +1,6 @@
+{
+  "alias": ["ignitinsharma.vercel.app"],
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
