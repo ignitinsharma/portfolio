@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="min-h-screen flex items-center justify-center relative overflow-hidden"
+      className="min-h-screen flex items-center justify-center relative overflow-hidden z-[10]"
       style={{ backgroundColor: "#181616" }}
     >
       {/* Background with consistent color */}
@@ -56,16 +56,16 @@ export default function Hero() {
                 initial={{ opacity: 0, scale: 0.8 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 1.2, delay: 0.4 }}
-                className="relative"
+                className="relative group"
               >
-                <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 mx-auto">
-                  <div className="absolute inset-0 bg-green-400/20 rounded-full blur-3xl" />
+                <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 mx-auto overflow-hidden rounded-full group-hover:scale-105 transition-transform duration-500">
+                  <div className="absolute inset-0 bg-green-400/20 rounded-full blur-3xl scale-110 group-hover:scale-125 transition-transform duration-700 ease-out" />
                   <Image
                     src="https://github.com/ignitinsharma/projects-images/blob/main/my-images/myimage.png?raw=true"
                     alt="Nitin Sharma"
                     width={400}
                     height={400}
-                    className="relative z-10 w-full h-full object-cover object-top rounded-full"
+                    className="relative z-10 w-full h-full object-cover object-top rounded-full scale-125 group-hover:scale-150 transition-transform duration-700 ease-out"
                     priority
                   />
                 </div>
@@ -135,7 +135,7 @@ export default function Hero() {
                   href="https://x.com/nitinbatman_"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-green-400 transition-colors font-normal"
+                  className="hover:text-green-400 transition-colors font-normal !z-[10000000]"
                 >
                   / X (Twitter)
                 </a>

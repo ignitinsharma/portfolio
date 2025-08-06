@@ -70,7 +70,7 @@ export default function ScrollingSection() {
       {/* Scrolling Text Background - Only show during scrolling section */}
       <motion.div 
         style={{ opacity: backgroundTextOpacity }}
-        className="fixed inset-0 z-0 flex items-center justify-center"
+        className="fixed inset-0 z-[0] flex items-center justify-center pointer-events-none"
       >
         <div className="relative w-full h-full flex items-center overflow-hidden">
           {/* First scrolling text */}
@@ -108,7 +108,7 @@ export default function ScrollingSection() {
       </motion.div>
 
       {/* Images Container - Fixed position for better control */}
-      <div className="fixed inset-0 z-10">
+      <div className="fixed inset-0 z-[2] pointer-events-none">
         <div className="h-screen flex items-center justify-center">
           <div className="relative w-96 h-96">
             {/* Image 1 */}

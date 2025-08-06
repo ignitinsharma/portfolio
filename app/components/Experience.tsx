@@ -1,7 +1,7 @@
-"use client"
+"use client";
 
-import { motion } from "framer-motion"
-import { Calendar, MapPin, TrendingUp } from "lucide-react"
+import { motion } from "framer-motion";
+import { Calendar, MapPin, TrendingUp } from "lucide-react";
 
 export default function Experience() {
   const experiences = [
@@ -11,6 +11,7 @@ export default function Experience() {
       duration: "Aug 2023 – Present",
       location: "Remote",
       achievements: [
+        "Developed an AI-powered chatbot for Ablespace using Vertex AI, enabling users to interact with the website and ask education-related queries, enhancing user support and engagement.",
         "Designed and built the 'IEP Document System' using React, TypeScript, Google Cloud Platform, and Vertex AI, reducing manual processing time by 65% and achieving 99% data accuracy.",
         "Created WCAG AA-compliant dashboards with React Query and Chart.js, improving user engagement by 22%.",
         "Optimized document generation (PDF/DOCX/CSV) with custom hooks, reducing generation time by 45%.",
@@ -32,10 +33,14 @@ export default function Experience() {
       ],
       current: false,
     },
-  ]
+  ];
 
   return (
-    <section id="experience" className="py-32" style={{ backgroundColor: "#181616" }}>
+    <section
+      id="experience"
+      className="py-32"
+      style={{ backgroundColor: "#181616" }}
+    >
       <div className="container mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -45,7 +50,9 @@ export default function Experience() {
           className="mb-20"
         >
           <p className="text-green-400 text-sm font-mono mb-6">// Experience</p>
-          <h2 className="text-5xl lg:text-6xl font-bold text-white">Professional Journey</h2>
+          <h2 className="text-5xl lg:text-6xl font-bold text-white">
+            Professional Journey
+          </h2>
         </motion.div>
 
         <div className="space-y-16">
@@ -72,14 +79,20 @@ export default function Experience() {
                 <div className="space-y-4">
                   <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
                     <div>
-                      <h3 className="text-3xl font-bold text-white mb-2">{exp.company}</h3>
-                      <p className="text-xl text-green-400 font-semibold">{exp.position}</p>
+                      <h3 className="text-3xl font-bold text-white mb-2">
+                        {exp.company}
+                      </h3>
+                      <p className="text-xl text-green-400 font-semibold">
+                        {exp.position}
+                      </p>
                     </div>
 
                     {exp.current && (
                       <div className="flex items-center space-x-2 bg-green-400/10 text-green-400 px-4 py-2 rounded-full border border-green-400/20">
                         <TrendingUp size={16} />
-                        <span className="text-sm font-medium">Current Role</span>
+                        <span className="text-sm font-medium">
+                          Current Role
+                        </span>
                       </div>
                     )}
                   </div>
@@ -98,14 +111,19 @@ export default function Experience() {
 
                 {/* Achievements */}
                 <div className="space-y-4">
-                  <h4 className="text-lg font-semibold text-white">Key Achievements</h4>
+                  <h4 className="text-lg font-semibold text-white">
+                    Key Achievements
+                  </h4>
                   <ul className="space-y-4">
                     {exp.achievements.map((achievement, achievementIndex) => (
                       <motion.li
                         key={achievementIndex}
                         initial={{ opacity: 0, x: -20 }}
                         whileInView={{ opacity: 1, x: 0 }}
-                        transition={{ duration: 0.6, delay: index * 0.2 + achievementIndex * 0.1 }}
+                        transition={{
+                          duration: 0.6,
+                          delay: index * 0.2 + achievementIndex * 0.1,
+                        }}
                         viewport={{ once: true }}
                         className="flex items-start space-x-4 group"
                       >
@@ -150,5 +168,5 @@ export default function Experience() {
         </motion.div>
       </div>
     </section>
-  )
+  );
 }

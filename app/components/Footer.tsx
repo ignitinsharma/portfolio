@@ -1,27 +1,29 @@
-"use client"
+"use client";
 
-import { motion } from "framer-motion"
+import { motion } from "framer-motion";
 
 export default function Footer() {
   const quickLinks = [
     { name: "HOME", href: "#home" },
     { name: "ABOUT", href: "#about" },
     { name: "WORKS", href: "#projects" },
-    { name: "BLOGS", href: "#blogs" },
     {
       name: "HIRE ME",
       href: "mailto:ignitinsharma@outlook.com?subject=Project Inquiry&body=Hi Nitin, I'd like to discuss a project with you.",
     },
-  ]
+  ];
 
   const socialLinks = [
     { name: "GITHUB", href: "https://github.com/ignitinsharma/" },
     { name: "LINKEDIN", href: "https://www.linkedin.com/in/ignitinsharma/" },
     { name: "X (TWITTER)", href: "https://x.com/nitinbatman_" },
-  ]
+  ];
 
   return (
-    <footer className="py-20 relative overflow-hidden" style={{ backgroundColor: "#181616" }}>
+    <footer
+      className="py-20 relative overflow-hidden"
+      style={{ backgroundColor: "#181616" }}
+    >
       {/* Background with same gradient as CTA */}
       <div className="absolute inset-0 bg-gradient-to-b from-green-900/30 via-[#181616] to-[#181616]"></div>
 
@@ -34,14 +36,18 @@ export default function Footer() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <h3 className="text-green-400 font-normal mb-8 text-lg tracking-wide">Quick links</h3>
+            <h3 className="text-green-400 font-normal mb-8 text-lg tracking-wide">
+              Quick links
+            </h3>
             <ul className="space-y-4">
               {quickLinks.map((link) => (
                 <li key={link.name}>
                   <a
                     href={link.href}
                     className="text-white hover:text-green-400 transition-colors duration-300 text-lg font-normal tracking-wide"
-                    target={link.href.startsWith("mailto:") ? "_self" : undefined}
+                    target={
+                      link.href.startsWith("mailto:") ? "_self" : undefined
+                    }
                   >
                     {link.name}
                   </a>
@@ -58,7 +64,9 @@ export default function Footer() {
             viewport={{ once: true }}
             className="relative"
           >
-            <h3 className="text-green-400 font-normal mb-8 text-lg tracking-wide">Social Link</h3>
+            <h3 className="text-green-400 font-normal mb-8 text-lg tracking-wide">
+              Social Link
+            </h3>
             <ul className="space-y-4">
               {socialLinks.map((link) => (
                 <li key={link.name}>
@@ -80,5 +88,5 @@ export default function Footer() {
         </div>
       </div>
     </footer>
-  )
+  );
 }
