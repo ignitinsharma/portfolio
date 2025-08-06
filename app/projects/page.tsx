@@ -142,16 +142,20 @@ export default function ProjectsPage() {
   return (
     <main className="min-h-screen" style={{ backgroundColor: "#181616" }}>
       {/* Header */}
-      <header className="relative z-10 p-6">
-        <Link
-          href="/"
-          className="text-xl font-bold text-white hover:text-green-400 transition-colors"
-        >
-          NITIN SHARMA
-        </Link>
+      <header className="fixed top-0 left-0 right-0 z-[100] bg-[#181616] backdrop-blur-sm">
+        <div className="container mx-auto px-4 sm:px-6 py-6">
+          <div className="flex items-center justify-between">
+            <Link
+              href="/"
+              className="text-lg sm:text-xl font-bold text-white transition-colors"
+            >
+              NITIN SHARMA
+            </Link>
+          </div>
+        </div>
       </header>
 
-      <div className="container mx-auto px-6 py-16">
+      <div className="container mx-auto px-6 py-16 pt-32">
         {/* Page Header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}

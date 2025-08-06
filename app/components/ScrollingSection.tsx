@@ -82,7 +82,7 @@ export default function ScrollingSection() {
               ease: "linear",
               repeatType: "loop",
             }}
-            className="absolute whitespace-nowrap text-8xl lg:text-9xl font-black text-gray-500/50 select-none flex-shrink-0"
+            className="absolute whitespace-nowrap text-8xl lg:text-9xl font-black text-white/30 select-none flex-shrink-0"
             style={{ minWidth: "200%" }}
           >
             NITIN SHARMA ✱ NITIN SHARMA ✱ NITIN SHARMA ✱ NITIN SHARMA ✱ NITIN

@@ -1,6 +1,6 @@
 {
   "alias": ["ignitinsharma.vercel.app"],
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
-  ]
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "framework": "nextjs"
 }

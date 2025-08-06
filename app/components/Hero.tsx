@@ -113,7 +113,7 @@ export default function Hero() {
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 1 }}
-                className="flex flex-wrap gap-4 sm:gap-8 text-xs sm:text-sm text-gray-400 justify-center lg:justify-start"
+                className="flex flex-wrap gap-4 sm:gap-8 text-xs sm:text-sm text-white justify-center lg:justify-start"
               >
                 <a
                   href="https://www.linkedin.com/in/ignitinsharma/"
