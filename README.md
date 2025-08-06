@@ -111,10 +111,6 @@ The portfolio uses a dark theme with green accents. Main colors:
 3. **Experience**: Edit `app/components/Experience.tsx` for work history
 4. **Contact**: Update email in `app/components/Footer.tsx`
 
-### Images
-- Replace images in `public/images/` directory
-- Update image paths in respective components
-
 ## 🔧 Key Components
 
 ### Header
@@ -136,36 +132,6 @@ The portfolio uses a dark theme with green accents. Main colors:
 - Email integration
 - Social media links
 - Professional contact form
-
-## 📱 Responsive Design
-
-The portfolio is fully responsive with breakpoints:
-- Mobile: < 768px
-- Tablet: 768px - 1024px
-- Desktop: > 1024px
-
-## 🚀 Deployment
-
-### Vercel (Recommended)
-1. Push code to GitHub
-2. Connect repository to Vercel
-3. Deploy automatically
-
-### Other Platforms
-- Netlify
-- Railway
-- DigitalOcean App Platform
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ## 👤 Contact
 
