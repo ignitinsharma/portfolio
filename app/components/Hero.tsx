@@ -1,9 +1,28 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
+import { useState, useEffect } from "react";
 
 export default function Hero() {
+  const [currentTitleIndex, setCurrentTitleIndex] = useState(0);
+
+  const titles = [
+    "Frontend Developer",
+    "UI Developer",
+    "Full Stack Developer",
+    "React Developer",
+    "Next.js Developer",
+  ];
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentTitleIndex((prev) => (prev + 1) % titles.length);
+    }, 4000);
+
+    return () => clearInterval(interval);
+  }, [titles.length]);
+
   return (
     <section
       id="home"
@@ -35,7 +54,21 @@ export default function Hero() {
               transition={{ duration: 0.8 }}
               className="text-base sm:text-lg text-white mb-4 sm:mb-6 md:mb-8 font-normal md:mt-8"
             >
-              {"Hey, 👋 I'm a Full Stack Developer"}
+              {"Hey, 👋 I'm a "}
+              <span className="inline-block min-w-[200px] sm:min-w-[250px]">
+                <AnimatePresence mode="wait">
+                  <motion.span
+                    key={currentTitleIndex}
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: -20 }}
+                    transition={{ duration: 0.5 }}
+                    className="text-green-400 font-semibold"
+                  >
+                    {titles[currentTitleIndex]}
+                  </motion.span>
+                </AnimatePresence>
+              </span>
             </motion.p>
 
             <motion.h1
