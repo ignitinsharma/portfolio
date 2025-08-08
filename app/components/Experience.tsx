@@ -26,13 +26,7 @@ export default function Experience() {
         "Migrated legacy code to modern hooks, cutting bundle size by 15%.",
       ],
       techStack: {
-        Frontend: [
-          "React",
-          "Next.js",
-          "TypeScript",
-          "Tailwind CSS",
-          "Framer Motion",
-        ],
+        Frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
         Backend: ["Node.js", "Nest.js", "REST APIs"],
         Database: ["MongoDB", "Firebase"],
         Cloud: ["Google Cloud Platform", "Vertex AI", "AWS"],
@@ -205,8 +199,8 @@ export default function Experience() {
                   </h4>
                   <ul className="space-y-3">
                     {exp.achievements.map((achievement, idx) => (
-                      <li key={idx} className="flex items-start space-x-3">
-                        <span className="text-green-400 mt-2">•</span>
+                      <li key={idx} className="flex items-center space-x-3">
+                        <span className="text-green-400 flex-shrink-0">•</span>
                         <span className="text-gray-300 text-sm leading-relaxed">
                           {achievement}
                         </span>
