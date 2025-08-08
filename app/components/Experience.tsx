@@ -1,7 +1,14 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Calendar, MapPin, TrendingUp, Code, Database, Palette } from "lucide-react";
+import {
+  Calendar,
+  MapPin,
+  TrendingUp,
+  Code,
+  Database,
+  Palette,
+} from "lucide-react";
 
 export default function Experience() {
   const experiences = [
@@ -19,11 +26,17 @@ export default function Experience() {
         "Migrated legacy code to modern hooks, cutting bundle size by 15%.",
       ],
       techStack: {
-        "Frontend": ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
-        "Backend": ["Node.js", "Express", "REST APIs"],
-        "Database": ["MongoDB", "PostgreSQL", "Firebase"],
-        "Cloud": ["Google Cloud Platform", "Vertex AI", "AWS"],
-        "Tools": ["Git", "VS Code", "Postman", "Figma"]
+        Frontend: [
+          "React",
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "Framer Motion",
+        ],
+        Backend: ["Node.js", "Nest.js", "REST APIs"],
+        Database: ["MongoDB", "Firebase"],
+        Cloud: ["Google Cloud Platform", "Vertex AI", "AWS"],
+        Tools: ["Git", "VS Code", "Postman", "Figma"],
       },
       current: true,
     },
@@ -39,9 +52,9 @@ export default function Experience() {
         "Collaborated with backend teams to integrate REST APIs seamlessly, improving data handling efficiency and user experience.",
       ],
       techStack: {
-        "Frontend": ["React", "JavaScript", "Tailwind CSS", "HTML/CSS"],
-        "Backend": ["REST APIs", "JSON"],
-        "Tools": ["Git", "VS Code", "Chrome DevTools"]
+        Frontend: ["React", "JavaScript", "Tailwind CSS", "HTML/CSS"],
+        Backend: ["REST APIs", "JSON"],
+        Tools: ["Git", "VS Code", "Chrome DevTools"],
       },
       current: false,
     },
@@ -131,32 +144,51 @@ export default function Experience() {
                 >
                   <div className="flex items-center space-x-2 mb-4">
                     <Code className="text-green-400" size={20} />
-                    <h4 className="text-lg font-semibold text-white">Tech Stack</h4>
+                    <h4 className="text-lg font-semibold text-white">
+                      Tech Stack
+                    </h4>
                   </div>
-                  
+
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {Object.entries(exp.techStack).map(([category, technologies]) => (
-                      <div key={category} className="space-y-3">
-                        <div className="flex items-center space-x-2">
-                          {category === "Frontend" && <Palette className="text-blue-400" size={16} />}
-                          {category === "Backend" && <Code className="text-green-400" size={16} />}
-                          {category === "Database" && <Database className="text-purple-400" size={16} />}
-                          {category === "Cloud" && <TrendingUp className="text-orange-400" size={16} />}
-                          {category === "Tools" && <Code className="text-gray-400" size={16} />}
-                          <span className="text-sm font-medium text-gray-300">{category}</span>
-                        </div>
-                        <div className="flex flex-wrap gap-2">
-                          {technologies.map((tech: string) => (
-                            <span
-                              key={tech}
-                              className="px-3 py-1 bg-gray-800/50 border border-gray-700/50 rounded-full text-xs text-gray-300 hover:text-green-400 transition-colors"
-                            >
-                              {tech}
+                    {Object.entries(exp.techStack).map(
+                      ([category, technologies]) => (
+                        <div key={category} className="space-y-3">
+                          <div className="flex items-center space-x-2">
+                            {category === "Frontend" && (
+                              <Palette className="text-blue-400" size={16} />
+                            )}
+                            {category === "Backend" && (
+                              <Code className="text-green-400" size={16} />
+                            )}
+                            {category === "Database" && (
+                              <Database className="text-purple-400" size={16} />
+                            )}
+                            {category === "Cloud" && (
+                              <TrendingUp
+                                className="text-orange-400"
+                                size={16}
+                              />
+                            )}
+                            {category === "Tools" && (
+                              <Code className="text-gray-400" size={16} />
+                            )}
+                            <span className="text-sm font-medium text-gray-300">
+                              {category}
                             </span>
-                          ))}
+                          </div>
+                          <div className="flex flex-wrap gap-2">
+                            {technologies.map((tech: string) => (
+                              <span
+                                key={tech}
+                                className="px-3 py-1 bg-gray-800/50 border border-gray-700/50 rounded-full text-xs text-gray-300 hover:text-green-400 transition-colors"
+                              >
+                                {tech}
+                              </span>
+                            ))}
+                          </div>
                         </div>
-                      </div>
-                    ))}
+                      )
+                    )}
                   </div>
                 </motion.div>
 
@@ -168,12 +200,16 @@ export default function Experience() {
                   viewport={{ once: true }}
                   className="space-y-4"
                 >
-                  <h4 className="text-lg font-semibold text-white">Key Achievements</h4>
+                  <h4 className="text-lg font-semibold text-white">
+                    Key Achievements
+                  </h4>
                   <ul className="space-y-3">
                     {exp.achievements.map((achievement, idx) => (
                       <li key={idx} className="flex items-start space-x-3">
                         <span className="text-green-400 mt-2">•</span>
-                        <span className="text-gray-300 text-sm leading-relaxed">{achievement}</span>
+                        <span className="text-gray-300 text-sm leading-relaxed">
+                          {achievement}
+                        </span>
                       </li>
                     ))}
                   </ul>
