@@ -140,5 +140,3 @@ The portfolio uses a dark theme with green accents. Main colors:
 - **LinkedIn**: [Nitin Sharma](https://www.linkedin.com/in/ignitinsharma/)
 - **Twitter**: [@nitinbatman_](https://x.com/nitinbatman_)
 
----
-
