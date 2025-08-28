@@ -1,4 +1,4 @@
-#Portfolio
+# Portfolio
 
 A modern, responsive portfolio website built with Next.js, TypeScript, and Tailwind CSS. Features smooth animations, dark theme, and a professional design showcasing web development skills and projects.
 
@@ -134,7 +134,6 @@ The portfolio uses a dark theme with green accents. Main colors:
 - Professional contact form
 
 ### 👤 Contact
-
 - **Email**: ignitinsharma@outlook.com
 - **GitHub**: [@ignitinsharma](https://github.com/ignitinsharma/)
 - **LinkedIn**: [Nitin Sharma](https://www.linkedin.com/in/ignitinsharma/)
