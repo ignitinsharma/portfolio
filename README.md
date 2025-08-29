@@ -133,7 +133,7 @@ The portfolio uses a dark theme with green accents. Main colors:
 - Social media links
 - Professional contact form
 
-### 👤 Contact
+### 👤 Contacts
 - **Email**: ignitinsharma@outlook.com
 - **GitHub**: [@ignitinsharma](https://github.com/ignitinsharma/)
 - **LinkedIn**: [Nitin Sharma](https://www.linkedin.com/in/ignitinsharma/)
