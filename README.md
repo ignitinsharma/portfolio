@@ -140,4 +140,4 @@ The portfolio uses a dark theme with green accents. Main colors:
 - **Twitter**: [@nitinbatman_](https://x.com/nitinbatman_)
 
 
-thanks everyone
+thanks
