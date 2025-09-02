@@ -138,5 +138,3 @@ The portfolio uses a dark theme with green accents. Main colors:
 - **GitHub**: [@ignitinsharma](https://github.com/ignitinsharma/)
 - **LinkedIn**: [Nitin Sharma](https://www.linkedin.com/in/ignitinsharma/)
 - **Twitter**: [@nitinbatman_](https://x.com/nitinbatman_)
-
-Remove code this
