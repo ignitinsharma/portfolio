@@ -1,5 +1,4 @@
 {
-  "name": "portfolio-nitinsharma",
   "version": 2,
   "builds": [
     {
@@ -15,10 +14,5 @@
   ],
   "env": {
     "NODE_ENV": "production"
-  },
-  "functions": {
-    "app/**/*.tsx": {
-      "runtime": "nodejs18.x"
-    }
   }
 }
