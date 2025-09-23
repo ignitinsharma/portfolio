@@ -1,83 +1,86 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: #181616;
-  --foreground: rgb(255, 255, 255);
-  --card: #181616;
-  --card-foreground: rgb(255, 255, 255);
-  --popover: #181616;
-  --popover-foreground: rgb(255, 255, 255);
-  --primary: rgb(255, 255, 255);
-  --primary-foreground: #181616;
-  --secondary: oklch(0.15 0 0);
-  --secondary-foreground: rgb(255, 255, 255);
+  /* Updated background color to #110f0f and green color to #4ade80 */
+  --background: #110f0f; /* Updated to requested background color */
+  --foreground: oklch(0.95 0 0); /* Light text */
+  --card: oklch(0.12 0 0); /* Dark card background */
+  --card-foreground: oklch(0.95 0 0);
+  --popover: oklch(0.12 0 0);
+  --popover-foreground: oklch(0.95 0 0);
+  --primary: oklch(0.95 0 0);
+  --primary-foreground: oklch(0.08 0 0);
+  --secondary: oklch(0.18 0 0); /* Slightly lighter dark */
+  --secondary-foreground: oklch(0.95 0 0);
   --muted: oklch(0.15 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.15 0 0);
-  --accent-foreground: rgb(255, 255, 255);
+  --muted-foreground: oklch(0.65 0 0); /* Muted text */
+  --accent: oklch(0.18 0 0);
+  --accent-foreground: oklch(0.95 0 0);
   --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: oklch(0.15 0 0);
-  --input: oklch(0.15 0 0);
-  --ring: oklch(0.439 0 0);
+  --destructive-foreground: oklch(0.95 0 0);
+  --border: oklch(0.25 0 0); /* Subtle borders */
+  --input: oklch(0.18 0 0);
+  --ring: oklch(0.4 0 0);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
   --chart-4: oklch(0.828 0.189 84.429);
   --chart-5: oklch(0.769 0.188 70.08);
-  --radius: 0.625rem;
-  --sidebar: #181616;
-  --sidebar-foreground: rgb(255, 255, 255);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: rgb(255, 255, 255);
-  --sidebar-accent: oklch(0.15 0 0);
-  --sidebar-accent-foreground: rgb(255, 255, 255);
-  --sidebar-border: oklch(0.15 0 0);
-  --sidebar-ring: oklch(0.439 0 0);
-  --mouse-x: 0px;
-  --mouse-y: 0px;
+  --radius: 0.75rem;
+  --sidebar: oklch(0.12 0 0);
+  --sidebar-foreground: oklch(0.95 0 0);
+  --sidebar-primary: oklch(0.95 0 0);
+  --sidebar-primary-foreground: oklch(0.08 0 0);
+  --sidebar-accent: oklch(0.18 0 0);
+  --sidebar-accent-foreground: oklch(0.95 0 0);
+  --sidebar-border: oklch(0.25 0 0);
+  --sidebar-ring: oklch(0.4 0 0);
+  /* Added custom green color variable */
+  --green-accent: #4ade80;
 }
 
 .dark {
-  --background: #181616;
-  --foreground: rgb(255, 255, 255);
-  --card: #181616;
-  --card-foreground: rgb(255, 255, 255);
-  --popover: #181616;
-  --popover-foreground: rgb(255, 255, 255);
-  --primary: rgb(255, 255, 255);
-  --primary-foreground: #181616;
-  --secondary: oklch(0.15 0 0);
-  --secondary-foreground: rgb(255, 255, 255);
+  --background: #110f0f;
+  --foreground: oklch(0.95 0 0);
+  --card: oklch(0.12 0 0);
+  --card-foreground: oklch(0.95 0 0);
+  --popover: oklch(0.12 0 0);
+  --popover-foreground: oklch(0.95 0 0);
+  --primary: oklch(0.95 0 0);
+  --primary-foreground: oklch(0.08 0 0);
+  --secondary: oklch(0.18 0 0);
+  --secondary-foreground: oklch(0.95 0 0);
   --muted: oklch(0.15 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.15 0 0);
-  --accent-foreground: rgb(255, 255, 255);
+  --muted-foreground: oklch(0.65 0 0);
+  --accent: oklch(0.18 0 0);
+  --accent-foreground: oklch(0.95 0 0);
   --destructive: oklch(0.396 0.141 25.723);
-  --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.15 0 0);
-  --input: oklch(0.15 0 0);
-  --ring: oklch(0.439 0 0);
+  --destructive-foreground: oklch(0.95 0 0);
+  --border: oklch(0.25 0 0);
+  --input: oklch(0.18 0 0);
+  --ring: oklch(0.4 0 0);
   --chart-1: oklch(0.488 0.243 264.376);
   --chart-2: oklch(0.696 0.17 162.48);
   --chart-3: oklch(0.769 0.188 70.08);
   --chart-4: oklch(0.627 0.265 303.9);
   --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: #181616;
-  --sidebar-foreground: rgb(255, 255, 255);
+  --sidebar: oklch(0.12 0 0);
+  --sidebar-foreground: oklch(0.95 0 0);
   --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: rgb(255, 255, 255);
-  --sidebar-accent: oklch(0.15 0 0);
-  --sidebar-accent-foreground: rgb(255, 255, 255);
-  --sidebar-border: oklch(0.15 0 0);
-  --sidebar-ring: oklch(0.439 0 0);
+  --sidebar-primary-foreground: oklch(0.95 0 0);
+  --sidebar-accent: oklch(0.18 0 0);
+  --sidebar-accent-foreground: oklch(0.95 0 0);
+  --sidebar-border: oklch(0.25 0 0);
+  --sidebar-ring: oklch(0.4 0 0);
+  --green-accent: #4ade80;
 }
 
 @theme inline {
+  /* Updated to use Space Grotesk font */
+  --font-sans: var(--font-space-grotesk);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -114,181 +117,47 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  /* Added green accent color to theme */
+  --color-green-accent: var(--green-accent);
 }
 
 @layer base {
-  html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 100px;
-    font-family: var(--font-space-grotesk), "Space Grotesk", "Space Grotesk Placeholder", sans-serif;
-    background-color: #181616;
+  * {
+    @apply border-border outline-ring/50;
   }
-
   body {
-    @apply text-foreground;
-    background-color: #181616;
-    overflow-x: hidden;
-    font-feature-settings: "kern" 1, "liga" 1;
-    font-family: var(--font-space-grotesk), "Space Grotesk", "Space Grotesk Placeholder", sans-serif;
-    font-weight: 400;
-    line-height: 1.625; /* 26px line height for 16px font */
-    letter-spacing: -0.01em;
-    color: rgb(255, 255, 255);
-    font-size: 16px;
-  }
-
-  /* Enhanced typography for better matching */
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
-    font-family: var(--font-space-grotesk), "Space Grotesk", "Space Grotesk Placeholder", sans-serif;
-    font-weight: 700;
-    letter-spacing: -0.025em;
-    line-height: 1.2;
-    color: rgb(255, 255, 255);
-  }
-
-  p {
-    font-family: var(--font-space-grotesk), "Space Grotesk", "Space Grotesk Placeholder", sans-serif;
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 26px;
-    color: rgb(255, 255, 255);
-  }
-
-  .font-mono {
-    font-family: var(--font-mono), "SF Mono", Monaco, "Cascadia Code", "Roboto Mono", Consolas, "Courier New", monospace;
-  }
-
-  /* Specific font weights */
-  .font-light {
-    font-weight: 300;
-  }
-  .font-normal {
-    font-weight: 400;
-  }
-  .font-medium {
-    font-weight: 500;
-  }
-  .font-semibold {
-    font-weight: 600;
-  }
-  .font-bold {
-    font-weight: 700;
-  }
-  .font-extrabold {
-    font-weight: 800;
-  }
-  .font-black {
-    font-weight: 900;
+    @apply bg-background text-foreground;
   }
 }
 
+/* Added custom cursor styles for interactive elements */
 @layer utilities {
-  .text-gradient {
-    @apply bg-gradient-to-r from-green-400 to-blue-500 bg-clip-text text-transparent;
+  .cursor-green-dot {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="4" fill="%234ade80"/></svg>')
+      8 8, pointer;
   }
 
-  .smooth-scroll {
-    scroll-behavior: smooth;
-    scroll-snap-type: y proximity;
-  }
-
-  section {
-    scroll-snap-align: start;
-  }
-
-  /* Typography utilities */
-  .tracking-tight {
-    letter-spacing: -0.025em;
-  }
-
-  .tracking-wide {
-    letter-spacing: 0.025em;
-  }
-
-  .tracking-wider {
-    letter-spacing: 0.05em;
-  }
-
-  /* Font family utilities */
-  .font-sans {
-    font-family: var(--font-space-grotesk), "Space Grotesk", "Space Grotesk Placeholder", sans-serif;
-  }
-
-  .font-mono {
-    font-family: var(--font-mono), "SF Mono", Monaco, "Cascadia Code", "Roboto Mono", Consolas, "Courier New", monospace;
-  }
-
-  /* Background utilities */
-  .bg-custom {
-    background-color: #181616 !important;
+  .cursor-green-dot:hover {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="4" fill="%234ade80"/></svg>')
+      8 8, pointer;
   }
 }
 
-/* Custom Cursor */
-.custom-cursor {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 20px;
-  height: 20px;
-  background: #10b981;
-  border-radius: 50%;
-  pointer-events: none;
-  z-index: 9999;
-  mix-blend-mode: difference;
-  transition: transform 0.15s ease, opacity 0.15s ease;
-}
-
-.custom-cursor-follower {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 8px;
-  height: 8px;
-  background: rgba(16, 185, 129, 0.6);
-  border-radius: 50%;
-  pointer-events: none;
-  z-index: 9998;
-  transition: transform 0.2s ease, opacity 0.15s ease;
-}
-
-/* Enhanced transitions */
-* {
-  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow,
-    transform, filter, backdrop-filter;
-  transition-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  transition-duration: 300ms;
-}
-
-/* Smooth scrolling improvements */
-html {
-  scroll-behavior: smooth;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  html {
-    scroll-behavior: smooth;
+/* Updated all green colors to use the new #4ade80 color */
+@layer components {
+  .text-green-400 {
+    color: #4ade80 !important;
   }
-}
 
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
-}
+  .bg-green-400 {
+    background-color: #4ade80 !important;
+  }
 
-::-webkit-scrollbar-track {
-  background-color: #181616;
-}
+  .border-green-400 {
+    border-color: #4ade80 !important;
+  }
 
-::-webkit-scrollbar-thumb {
-  @apply bg-green-400 rounded-full;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  @apply bg-green-300;
+  .hover\:bg-green-400:hover {
+    background-color: #4ade80 !important;
+  }
 }
