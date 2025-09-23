@@ -33,6 +33,35 @@ const projects = [
     deployedLink: "https://socialbuzz.vercel.app/",
   },
   {
+    title: "Portfolio",
+    subtitle: "Featured project",
+    description:
+      "A modern, responsive portfolio website built with Next.js, TypeScript, and Tailwind CSS. Features smooth animations, dark theme, and a professional design showcasing web development skills and projects.",
+    image: "/images/portfoliov2.png",
+    features: [
+      "Modern Design: Clean, professional dark theme with green accents",
+      "Responsive: Fully responsive across all devices",
+      "Smooth Animations: Framer Motion powered animations",
+      "Interactive Components: Custom cursor, smooth scrolling, and hover effects",
+      "Performance Optimized: Built with Next.js 15 for optimal performance",
+      "TypeScript: Full type safety throughout the application",
+      "Accessibility: WCAG compliant with proper semantic HTML",
+    ],
+    tags: [
+      "Next.js 15",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Radix UI",
+      "Lucide React",
+      "React Hook Form",
+      "Zod",
+      "Vercel",
+    ],
+    githubLink: "https://github.com/ignitinsharma/portfolio-v2",
+    deployedLink: "https://portfolio-v2-beta-brown.vercel.app/",
+  },
+  {
     title: "Clothyard",
     subtitle: "Featured project",
     description:

@@ -1,31 +1,40 @@
-"use client"
+"use client";
 
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
-import { useState, useEffect } from "react"
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { useState, useEffect } from "react";
 
-const roles = ["Frontend Developer", "Full Stack Developer", "UI Developer"]
+const roles = ["Frontend Developer", "Full Stack Developer", "UI Developer"];
 
 export function ProfileHeader() {
-  const [currentRoleIndex, setCurrentRoleIndex] = useState(0)
-  const [currentDateTime, setCurrentDateTime] = useState<Date | null>(null)
+  const [currentRoleIndex, setCurrentRoleIndex] = useState(0);
+  const [currentDateTime, setCurrentDateTime] = useState<Date | null>(null);
+  const [isVisible, setIsVisible] = useState(true);
 
   useEffect(() => {
     // Set the initial time once mounted on client
-    setCurrentDateTime(new Date())
-
-    const roleInterval = setInterval(() => {
-      setCurrentRoleIndex((prev) => (prev + 1) % roles.length)
-    }, 5000) // Change every 5 seconds
+    setCurrentDateTime(new Date());
 
     const timeInterval = setInterval(() => {
-      setCurrentDateTime(new Date())
-    }, 1000) // Update every second
+      setCurrentDateTime(new Date());
+    }, 1000); // Update every second
 
     return () => {
-      clearInterval(roleInterval)
-      clearInterval(timeInterval)
-    }
-  }, [])
+      clearInterval(timeInterval);
+    };
+  }, []);
+
+  useEffect(() => {
+    const roleInterval = setInterval(() => {
+      setIsVisible(false);
+
+      setTimeout(() => {
+        setCurrentRoleIndex((prev) => (prev + 1) % roles.length);
+        setIsVisible(true);
+      }, 300);
+    }, 4000);
+
+    return () => clearInterval(roleInterval);
+  }, []);
 
   const formatDate = (date: Date) => {
     return date.toLocaleDateString("en-IN", {
@@ -33,8 +42,8 @@ export function ProfileHeader() {
       day: "2-digit",
       month: "2-digit",
       year: "numeric",
-    })
-  }
+    });
+  };
 
   const formatTime = (date: Date) => {
     return date.toLocaleTimeString("en-IN", {
@@ -43,15 +52,15 @@ export function ProfileHeader() {
       hour: "2-digit",
       minute: "2-digit",
       second: "2-digit",
-    })
-  }
+    });
+  };
 
   return (
     <div className="space-y-4 md:space-y-6">
       {/* Profile Info */}
       <div className="flex items-start gap-3 md:gap-4">
         <Avatar className="w-12 h-12 md:w-16 md:h-16">
-          <AvatarImage src="/developer-avatar.png" alt="Profile" />
+          <AvatarImage src="/Batman.jpeg" alt="Profile" />
           <AvatarFallback className="bg-muted text-muted-foreground text-base md:text-lg font-semibold">
             N
           </AvatarFallback>
@@ -59,22 +68,32 @@ export function ProfileHeader() {
 
         <div className="flex-1">
           <div className="flex items-center gap-2 md:gap-3 mb-1">
-            <h1 className="text-xl md:text-2xl font-bold text-foreground">Nitin Sharma</h1>
+            <h1 className="text-xl md:text-2xl font-bold text-foreground">
+              Nitin Sharma
+            </h1>
           </div>
-          <p className="text-muted-foreground text-xs md:text-sm">@ignitinsharma</p>
+          <p className="text-muted-foreground text-xs md:text-sm">
+            @ignitinsharma
+          </p>
         </div>
       </div>
 
       {/* About Section */}
       <div>
         <p className="text-muted-foreground text-sm md:text-base leading-relaxed mb-4">
-          I craft fast, scalable, and user-friendly web applications with modern JavaScript frameworks — combining React
-          on the frontend with robust server-side solutions using Node.js.
+          I craft fast, scalable, and user-friendly web applications with modern
+          JavaScript frameworks — combining React on the frontend with robust
+          server-side solutions using Node.js.
         </p>
 
         <div className="text-lg md:text-xl font-semibold text-foreground">
           Hey, 👋 I'm a{" "}
-          <span className="font-bold transition-all duration-700 ease-in-out" style={{ color: "#4ade80" }}>
+          <span
+            className={`font-bold transition-opacity duration-600 ease-in-out ${
+              isVisible ? "opacity-100" : "opacity-0"
+            }`}
+            style={{ color: "#4ade80" }}
+          >
             {roles[currentRoleIndex]}
           </span>
         </div>
@@ -85,10 +104,10 @@ export function ProfileHeader() {
           {/* Date and Time on the left */}
           <div className="flex flex-col space-y-1">
             <div className="text-sm md:text-base font-medium text-foreground transition-all duration-300 ease-in-out">
-              {currentDateTime ? formatDate(currentDateTime) : ''}
+              {currentDateTime ? formatDate(currentDateTime) : ""}
             </div>
             <div className="text-xs md:text-sm text-muted-foreground font-mono transition-all duration-300 ease-in-out">
-              {currentDateTime ? formatTime(currentDateTime) : ''}
+              {currentDateTime ? formatTime(currentDateTime) : ""}
             </div>
           </div>
 
@@ -105,5 +124,5 @@ export function ProfileHeader() {
         </div>
       </div>
     </div>
-  )
+  );
 }
