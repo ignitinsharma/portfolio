@@ -1,8 +1,8 @@
-# Portfolio for Nitin sharma
+# Portfolio - Nitin Sharma
 
 A modern, responsive portfolio website built with Next.js, TypeScript, and Tailwind CSS. Features smooth animations, dark theme, and a professional design showcasing web development skills and projects.
 
-## 🚀 Live Demo is here
+## 🚀 Live Demo
 
 [Portfolio Link](https://ignitinsharma.vercel.app)
 
@@ -32,26 +32,26 @@ A modern, responsive portfolio website built with Next.js, TypeScript, and Tailw
 ```
 portfolio/
 ├── app/
-│   ├── components/          # Main page components
-│   │   ├── Header.tsx      # Navigation header
-│   │   ├── Hero.tsx        # Hero section
-│   │   ├── About.tsx       # About section
-│   │   ├── Services.tsx    # Services showcase
-│   │   ├── Experience.tsx  # Work experience
-│   │   ├── Projects.tsx    # Portfolio projects
-│   │   ├── Process.tsx     # Work process
-│   │   ├── CTA.tsx         # Call to action
-│   │   ├── Footer.tsx      # Footer with links
-│   │   └── ScrollingSection.tsx # Animated scroll section
 │   ├── globals.css         # Global styles
 │   ├── layout.tsx          # Root layout
-│   └── page.tsx            # Home page
+│   ├── page.tsx            # Home page
+│   └── projects/
+│       └── page.tsx        # Projects page
 ├── components/             # Shared UI components
+│   ├── cta-section.tsx     # Call to action section
+│   ├── daily-tool-stack.tsx # Daily tools showcase
+│   ├── experience-section.tsx # Work experience
+│   ├── profile-header.tsx  # Profile header component
+│   ├── projects-section.tsx # Projects showcase
+│   ├── social-links.tsx    # Social media links
+│   ├── tech-stack-sidebar.tsx # Tech stack sidebar
+│   ├── theme-provider.tsx  # Theme context provider
 │   └── ui/                # Radix UI components
+├── hooks/                 # Custom React hooks
+├── lib/                   # Utility functions
 ├── public/                # Static assets
 │   └── images/            # Project images
-├── lib/                   # Utility functions
-└── hooks/                 # Custom React hooks
+└── styles/                # Additional styles
 ```
 
 ## 🚀 Getting Started
@@ -90,6 +90,26 @@ portfolio/
 4. **Open your browser**
    Navigate to [http://localhost:3000](http://localhost:3000)
 
+## 🚀 Deployment
+
+This project is configured for deployment on Vercel at `ignitinsharma.vercel.app`.
+
+### Deploy to Vercel
+
+1. **Connect your repository to Vercel**
+   - Go to [vercel.com](https://vercel.com)
+   - Import your GitHub repository
+   - Vercel will automatically detect Next.js configuration
+
+2. **Configure environment variables** (if needed)
+   - Add any required environment variables in Vercel dashboard
+
+3. **Deploy**
+   - Push to main branch triggers automatic deployment
+   - Or manually deploy from Vercel dashboard
+
+The project includes `vercel.json` configuration for optimal deployment settings.
+
 ## 📝 Available Scripts
 
 - `npm run dev` - Start development server
@@ -106,32 +126,38 @@ The portfolio uses a dark theme with green accents. Main colors:
 - Text: White and gray variations
 
 ### Content Updates
-1. **Personal Info**: Update `app/components/Hero.tsx` for name, title, and description
-2. **Projects**: Modify `app/components/Projects.tsx` to add/remove projects
-3. **Experience**: Edit `app/components/Experience.tsx` for work history
-4. **Contact**: Update email in `app/components/Footer.tsx`
+1. **Personal Info**: Update `components/profile-header.tsx` for name, title, and description
+2. **Projects**: Modify `components/projects-section.tsx` and `app/projects/page.tsx` to add/remove projects
+3. **Experience**: Edit `components/experience-section.tsx` for work history
+4. **Contact**: Update email in `components/social-links.tsx`
 
 ## 🔧 Key Components
 
-### Header
-- Responsive navigation
-- Smooth scroll to sections
-- Mobile menu
-
-### Hero Section
+### Profile Header
+- Professional profile display
 - Animated text reveal
 - Call-to-action buttons
-- Background effects
 
-### Projects
+### Projects Section
 - Grid layout with hover effects
 - Project descriptions and links
 - Technology tags
+- Dedicated projects page
 
-### Contact
+### Experience Section
+- Work history timeline
+- Skills showcase
+- Professional achievements
+
+### Tech Stack Sidebar
+- Technology showcase
+- Interactive tool display
+- Skills categorization
+
+### Social Links
 - Email integration
 - Social media links
-- Professional contact form
+- Professional contact information
 
 ### 👤 Contacts
 - **Email**: ignitinsharma@outlook.com
