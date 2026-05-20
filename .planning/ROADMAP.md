@@ -39,7 +39,10 @@ Communicate in 10 seconds that this person builds things, thinks about products 
 4. CSS custom properties are defined on `:root` for all colors, fonts, and spacing tokens — everything downstream references these variables exclusively
 5. Google Fonts load with `display=swap` to prevent layout shift, with fallback font stacks declared
 
-**Plans**: TBD
+**Plans**: 1 plan
+
+Plans:
+- [ ] 01-01-PLAN.md — Build HTML skeleton with editorial typography, single-column layout, and CSS custom property design token system
 
 **UI hint**: yes
 
@@ -124,7 +127,7 @@ Phase 4: QA & Edge Cases
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/0 | Not started | - |
+| 1. Foundation | 0/1 | Planned | - |
 | 2. Content Sections | 0/0 | Not started | - |
 | 3. Visual Polish | 0/0 | Not started | - |
 | 4. QA & Edge Cases | 0/0 | Not started | - |
