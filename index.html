@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nitin Sharma — Product Builder</title>
+  <meta name="description" content="Product builder, full-stack developer, building Hiretivo.">
+  <script>
+    (function() {
+      var stored = localStorage.getItem('theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    /* ========================================
+       1. CUSTOM PROPERTIES (Design Tokens)
+       ======================================== */
+    :root {
+      /* ===== COLORS ===== */
+      --color-bg: #F5F2ED;
+      --color-text: #1A1A1A;
+      --color-text-muted: #888888;
+      --color-text-nav-inactive: #999999;
+      --color-accent: #C16E54;
+      --color-accent-hover: #A8573F;
+      --color-border: rgba(0, 0, 0, 0.1);
+      --color-divider-red: #E5534B;
+      --color-divider-yellow: #E9A028;
+      --color-divider-green: #57AB5A;
+      --color-status-open: #57AB5A;
+
+      /* ===== TYPOGRAPHY ===== */
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+
+      --text-xs: 0.75rem;
+      --text-sm: 0.875rem;
+      --text-base: 1rem;
+      --text-lg: 1.125rem;
+      --text-xl: 2rem;
+      --text-2xl: 2.5rem;
+
+      --leading-tight: 1.2;
+      --leading-body: 1.7;
+      --leading-relaxed: 1.8;
+
+      /* ===== SPACING ===== */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 2rem;
+      --space-xl: 3rem;
+      --space-section: clamp(3rem, 6vw, 5rem);
+
+      /* ===== LAYOUT ===== */
+      --max-width: 700px;
+      --container-padding: 1.5rem;
+      --container-padding-desktop: 2rem;
+
+      /* ===== MISC ===== */
+      --radius-full: 999px;
+      --radius-circle: 50%;
+      --transition-fast: 150ms ease;
+      --transition-base: 300ms ease;
+    }
+
+    /* [data-theme="dark"] color overrides added in Phase 3 */
+
+    /* Accent color #C16E54 reserved for: link hover states, subtle decorative elements only */
+    /* NOT used for: backgrounds, large areas, button backgrounds, pill backgrounds */
+
+    /* ========================================
+       2. RESET / BASE
+       ======================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      color-scheme: light dark;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: var(--font-body);
+      color: var(--color-text);
+      background-color: var(--color-bg);
+    }
+
+    img, picture, video, canvas, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    input, button, textarea, select {
+      font: inherit;
+    }
+
+    /* ========================================
+       3. TYPOGRAPHY
+       ======================================== */
+    body {
+      font-size: var(--text-base);
+      line-height: var(--leading-body);
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-display);
+      line-height: var(--leading-tight);
+      font-weight: 400;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: transparent;
+      transition: color var(--transition-fast),
+                  text-decoration-color var(--transition-fast);
+    }
+
+    a:hover {
+      color: var(--color-accent);
+      text-decoration-color: var(--color-accent);
+    }
+
+    /* ========================================
+       4. LAYOUT
+       ======================================== */
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 var(--container-padding);
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding: 0 var(--container-padding-desktop);
+      }
+    }
+
+    section, .section-divider {
+      margin-top: var(--space-section);
+      margin-bottom: var(--space-section);
+    }
+
+    section:first-of-type {
+      margin-top: 0;
+    }
+
+    section:last-of-type {
+      margin-bottom: var(--space-lg);
+    }
+
+    /* ========================================
+       5. COMPONENTS
+       ======================================== */
+    /* Component styles added in Phase 2: header, nav, bio, projects, pills, footer */
+
+    /* ========================================
+       6. DARK THEME
+       ======================================== */
+    /* Dark theme [data-theme="dark"] overrides added in Phase 3 */
+
+    /* ========================================
+       7. UTILITIES
+       ======================================== */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* ========================================
+       8. PRINT
+       ======================================== */
+    /* Print styles added in Phase 4 */
+
+    /* ========================================
+       9. RESPONSIVE
+       ======================================== */
+    /* Responsive breakpoints added in Phase 4 */
+  </style>
+</head>
+<body>
+  <header class="container">
+    <!-- Phase 2: Avatar, name, handle -->
+  </header>
+
+  <nav class="container" aria-label="Main navigation">
+    <!-- Phase 2: Home / Work / Writing / Contact links + dark mode toggle button -->
+  </nav>
+
+  <main>
+    <section id="bio" class="container">
+      <!-- Phase 2: 3 bio paragraphs (justified, italic emphasis on product names) -->
+    </section>
+
+    <div class="section-divider container" aria-hidden="true"><span></span></div>
+
+    <section id="work" class="container">
+      <!-- Phase 2: Project listings — Hiretivo, ABlespace, Advisions Research -->
+    </section>
+
+    <div class="section-divider container" aria-hidden="true"><span></span></div>
+
+    <section id="writing" class="container">
+      <!-- Phase 2: Build-in-public description + Twitter/X link -->
+    </section>
+
+    <div class="section-divider container" aria-hidden="true"><span></span></div>
+
+    <section id="stack" class="container">
+      <!-- Phase 2: Skill pills grouped by category (Frontend, Backend, AI/Product, Dev Tools, PM Frameworks) -->
+    </section>
+  </main>
+
+  <footer id="contact" class="container">
+    <!-- Phase 2: "Say hello" mailto link, social links (Twitter, LinkedIn, GitHub), "Open to PM roles" status dot -->
+  </footer>
+
+  <script>
+    // Phase 3+: Theme toggle listener, IntersectionObserver animations, etc.
+  </script>
+</body>
+</html>

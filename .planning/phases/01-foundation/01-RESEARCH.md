@@ -544,7 +544,7 @@ section:last-of-type {
 | A2 | 640px is the correct breakpoint for switching justified text to left-align | Common Pitfalls | Minor visual issue — justified text on narrow screens creates "rivers" but doesn't break functionality. Adjustable in Phase 4. |
 | A3 | `data-theme` attribute on `<html>` is the correct pattern (as decided in CONTEXT.md) vs. CSS class toggle | Architecture Patterns | Both patterns work identically for CSS. The attribute approach is slightly cleaner for CSS specificity. Low risk. |
 
-## Open Questions
+## Open Questions (RESOLVED)
 
 1. **Avatar image exists?**
    - What we know: `public/Batman.jpeg` exists in the Next.js project. This is likely not the intended avatar.
