@@ -89,32 +89,32 @@ Deferred to future release. Tracked but not in current roadmap.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| LAYOUT-01 | — | Pending |
-| LAYOUT-02 | — | Pending |
-| LAYOUT-03 | — | Pending |
-| BIO-01 | — | Pending |
-| WORK-01 | — | Pending |
-| WORK-02 | — | Pending |
-| WORK-03 | — | Pending |
-| WRITING-01 | — | Pending |
-| SKILL-01 | — | Pending |
-| SKILL-02 | — | Pending |
-| DIVIDER-01 | — | Pending |
-| FOOTER-01 | — | Pending |
-| DARK-01 | — | Pending |
-| DARK-02 | — | Pending |
-| DARK-03 | — | Pending |
-| RESP-01 | — | Pending |
-| A11Y-01 | — | Pending |
-| FALLBACK-01 | — | Pending |
-| PRINT-01 | — | Pending |
-| ANIM-01 | — | Pending |
-| ANIM-02 | — | Pending |
+| LAYOUT-01 | Phase 1 - Foundation | Pending |
+| LAYOUT-02 | Phase 2 - Content Sections | Pending |
+| LAYOUT-03 | Phase 2 - Content Sections | Pending |
+| BIO-01 | Phase 2 - Content Sections | Pending |
+| WORK-01 | Phase 2 - Content Sections | Pending |
+| WORK-02 | Phase 2 - Content Sections | Pending |
+| WORK-03 | Phase 2 - Content Sections | Pending |
+| WRITING-01 | Phase 2 - Content Sections | Pending |
+| SKILL-01 | Phase 3 - Visual Polish | Pending |
+| SKILL-02 | Phase 3 - Visual Polish | Pending |
+| DIVIDER-01 | Phase 3 - Visual Polish | Pending |
+| FOOTER-01 | Phase 2 - Content Sections | Pending |
+| DARK-01 | Phase 3 - Visual Polish | Pending |
+| DARK-02 | Phase 3 - Visual Polish | Pending |
+| DARK-03 | Phase 3 - Visual Polish | Pending |
+| RESP-01 | Phase 4 - QA & Edge Cases | Pending |
+| A11Y-01 | Phase 4 - QA & Edge Cases | Pending |
+| FALLBACK-01 | Phase 2 - Content Sections | Pending |
+| PRINT-01 | Phase 4 - QA & Edge Cases | Pending |
+| ANIM-01 | Phase 3 - Visual Polish | Pending |
+| ANIM-02 | Phase 3 - Visual Polish | Pending |
 
 **Coverage:**
 - v1 requirements: 21 total
-- Mapped to phases: 0
-- Unmapped: 21 ⚠️
+- Mapped to phases: 21
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-05-20*
