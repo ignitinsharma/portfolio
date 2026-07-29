@@ -29,7 +29,7 @@ public/images/
 
 ## Contact
 
-- Email: `ignitinsharma@outlook.com`
+- Email: `iamanitinsharma@gmail.com`
 - GitHub: [@ignitinsharma](https://github.com/ignitinsharma)
 - LinkedIn: [Nitin Sharma](https://www.linkedin.com/in/ignitinsharma/)
-- X: [@nitinbatman_](https://x.com/nitinbatman_)
+- X: [@iamanitinsharma](https://x.com/iamanitinsharma)

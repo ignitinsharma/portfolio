@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-const EMAIL = "ignitinsharma@outlook.com";
+const EMAIL = "iamanitinsharma@gmail.com";
 const PHONE = "+919034759540";
 
 export function SayHelloLink() {

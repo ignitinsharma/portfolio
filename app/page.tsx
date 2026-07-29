@@ -186,7 +186,7 @@ export default function HomePage() {
           />
         </div>
         <h1>
-          Nitin Sharma <em>aka</em> @nitinbatman_
+          Nitin Sharma <em>aka</em> @iamanitinsharma
         </h1>
       </header>
 
@@ -225,7 +225,7 @@ export default function HomePage() {
           <p className="contact-line">
             <SayHelloLink /> or follow me on{" "}
             <a
-              href="https://x.com/nitinbatman_"
+              href="https://x.com/iamanitinsharma"
               target="_blank"
               rel="noreferrer"
             >
@@ -361,11 +361,11 @@ export default function HomePage() {
           </p>
           <a
             className="text-link"
-            href="https://x.com/nitinbatman_"
+            href="https://x.com/iamanitinsharma"
             target="_blank"
             rel="noreferrer"
           >
-            @nitinbatman_ on X
+            @iamanitinsharma on X
           </a>
         </section>
 
@@ -400,7 +400,7 @@ export default function HomePage() {
         <div className="footer-links">
           <SayHelloLink />
           <span aria-hidden="true">/</span>
-          <a href="https://x.com/nitinbatman_" target="_blank" rel="noreferrer">
+          <a href="https://x.com/iamanitinsharma" target="_blank" rel="noreferrer">
             X
           </a>
           <span aria-hidden="true">/</span>

@@ -28,7 +28,7 @@ const sono = Sono({
 });
 
 export const metadata: Metadata = {
-  title: "Nitin Sharma aka @nitinbatman_",
+  title: "Nitin Sharma aka @iamanitinsharma",
   description:
     "Full-stack developer building Hiretivo, with work across React, Next.js, Node.js, and AI-powered products.",
   icons: {
