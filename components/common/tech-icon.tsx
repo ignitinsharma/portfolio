@@ -1,9 +1,14 @@
 import {
   Braces,
+  Box,
   Code2,
   Database,
   FileText,
+  KeyRound,
+  Mail,
+  Palette,
   ScanText,
+  Sparkles,
   type LucideIcon,
 } from "lucide-react"
 import * as simpleIcons from "simple-icons"
@@ -25,6 +30,13 @@ const GENERIC: Record<string, LucideIcon | undefined> = {
   "generic-editor": Code2,
   "generic-pdf": FileText,
   "generic-ocr": ScanText,
+  "generic-state": Box,
+  "generic-auth": KeyRound,
+  "generic-ai": Sparkles,
+  "generic-db": Database,
+  "generic-mail": Mail,
+  shadcnui: Palette,
+  chakraui: Palette,
 }
 
 /**

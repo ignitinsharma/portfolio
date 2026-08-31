@@ -167,7 +167,7 @@ export default function RootLayout({
             <MotionProvider>
               <UiFeedbackProvider>
                 <LenisSmoothScroll />
-                <UserCursor name="hi" />
+                <UserCursor name="Nitin" />
                 <SiteShell>{children}</SiteShell>
               </UiFeedbackProvider>
             </MotionProvider>
