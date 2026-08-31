@@ -29,7 +29,7 @@ export const experiences: Experience[] = [
     period: { start: "Aug 2023", end: "Jun 2026" },
     website: "https://ablespace.io",
     logo: "/logos/ablespace.svg",
-    isCurrent: true,
+    isCurrent: false,
   },
   {
     id: "advisions",

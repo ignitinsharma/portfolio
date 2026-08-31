@@ -7,7 +7,7 @@ export const profile = {
   roles: [
     "Full Stack Developer",
     "Founder @ Hiretivo",
-    "Product Thinker",
+    "GTM Engineer",
   ],
   meta: "India",
   age: 26,
@@ -32,8 +32,12 @@ export const bio: { text: string; strong?: string[] }[] = [
     text: "I'm Nitin Sharma (aka @iamanitinsharma) — a full-stack developer with three years of writing real code across React, Next.js, Node and the whole product stack.",
   },
   {
-    text: "Currently working at Ablespace and building Hiretivo on the side — an AI-powered job matching platform I'm building solo, sharing the build publicly on X.",
+    text: "Previously at Ablespace, now building Hiretivo — a high-developer-accessible job platform I'm building solo and sharing the build publicly on X.",
     strong: ["Ablespace", "Hiretivo"],
+  },
+  {
+    text: "Exploring frontend, full-stack and GTM Engineer roles — go-to-market, growth and product-led engineering where code meets distribution.",
+    strong: ["frontend, full-stack and GTM Engineer", "go-to-market"],
   },
   {
     text: "On the backend I work with Node.js, NestJS, Express, Prisma, PostgreSQL and MongoDB, with a bias toward strong validation and shipping fast.",
