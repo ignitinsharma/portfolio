@@ -37,6 +37,7 @@ const GENERIC: Record<string, LucideIcon | undefined> = {
   "generic-mail": Mail,
   shadcnui: Palette,
   chakraui: Palette,
+  openai: Sparkles,
 }
 
 /**
@@ -101,7 +102,9 @@ export function TechIcon({
   }
 
   const icon = lookup(slug)
-  if (!icon) return null
+  if (!icon) {
+    return <Sparkles aria-hidden className={`text-muted-foreground ${className}`} />
+  }
 
   return (
     <svg

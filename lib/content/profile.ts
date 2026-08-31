@@ -51,7 +51,6 @@ export type SocialLink = {
 
 export const socialLinks: SocialLink[] = [
   { name: "Resume", href: profile.resumeUrl, isExternal: true, icon: "resume" },
-  { name: "Contact", href: "/contact", isExternal: false, icon: "send" },
   {
     name: "GitHub",
     href: "https://github.com/ignitinsharma",
