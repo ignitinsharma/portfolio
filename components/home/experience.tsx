@@ -10,6 +10,7 @@ import { sectionIds } from "@/lib/content/site"
  * carries the long form.
  */
 function ExperienceRow({ experience }: { experience: Experience }) {
+  const isLightLogo = experience.id === "hiretivo" || experience.id === "ablespace"
   return (
     <li className="flex items-center gap-3">
       <span className="flex size-10 shrink-0 items-center justify-center select-none">
@@ -19,7 +20,11 @@ function ExperienceRow({ experience }: { experience: Experience }) {
             alt=""
             width={40}
             height={40}
-            className="size-10 rounded-[10px] object-cover"
+            className={
+              isLightLogo
+                ? "size-10 rounded-[10px] bg-white object-contain p-1.5"
+                : "size-10 rounded-[10px] object-cover"
+            }
           />
         ) : (
           <span className="size-10 rounded-[10px] bg-neutral-200 dark:bg-neutral-800" />
