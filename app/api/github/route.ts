@@ -9,9 +9,17 @@ export async function GET() {
   const login = process.env.GITHUB_USERNAME || DEFAULT_USER
 
   if (!token) {
+    // Return empty data with 200 so the client can hide the section
+    // without a console 500. The graph component treats empty weeks as
+    // "no data" and returns null silently.
     return NextResponse.json(
-      { error: "GitHub token not configured." },
-      { status: 500 }
+      { totalContributions: 0, weeks: [], _unconfigured: true },
+      {
+        status: 200,
+        headers: {
+          "Cache-Control": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+        },
+      }
     )
   }
 

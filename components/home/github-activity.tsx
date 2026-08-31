@@ -68,6 +68,12 @@ export function GitHubActivity() {
         if (!response.ok) throw new Error("Request failed")
         const data = await response.json()
         if (cancelled) return
+        // Token not configured → API returns empty weeks with 200 to avoid
+        // a console 500. Treat as "no data" and hide the section silently.
+        if (data._unconfigured || !data.weeks?.length) {
+          setFailed(true)
+          return
+        }
         setActivities(
           data.weeks.flatMap((week: { contributionDays: ContributionDay[] }) =>
             week.contributionDays.map((day) => ({

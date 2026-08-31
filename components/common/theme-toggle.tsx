@@ -1,6 +1,7 @@
 "use client"
 
 import { useCallback, useEffect, useRef, useState } from "react"
+import { Moon } from "lucide-react"
 import { useTheme } from "next-themes"
 
 import { AnimatedThemeToggler } from "@/components/ui/animated-theme-toggler"
@@ -41,12 +42,32 @@ export function ThemeToggle({ className }: { className?: string }) {
       ) {
         return
       }
-      if (event.key.toLowerCase() === "d") toggleTheme()
+      if (event.key?.toLowerCase() === "d") toggleTheme()
     }
 
     window.addEventListener("keydown", onKeyDown)
     return () => window.removeEventListener("keydown", onKeyDown)
   }, [toggleTheme])
+
+  // Avoid hydration mismatch: server always renders light (Moon), client
+  // may be dark. Render a static placeholder until mounted, then the
+  // animated toggler with the correct controlled theme.
+  if (!mounted) {
+    return (
+      <span ref={wrapperRef} className="inline-flex">
+        <span
+          aria-label="Toggle theme"
+          className={cn(
+            buttonVariants({ variant: "ghost", size: "icon" }),
+            "size-8 rounded-full [&_svg]:size-4 inline-flex items-center justify-center",
+            className
+          )}
+        >
+          <Moon className="size-4" aria-hidden />
+        </span>
+      </span>
+    )
+  }
 
   return (
     <Tooltip>
@@ -57,18 +78,9 @@ export function ThemeToggle({ className }: { className?: string }) {
         <span ref={wrapperRef} className="inline-flex">
           <AnimatedThemeToggler
             variant="circle"
-            // Controlled: next-themes stays the source of truth and handles
-            // persistence. Before mount resolvedTheme is undefined, so this
-            // reports light - matching the moon icon the server rendered.
             theme={isDark ? "dark" : "light"}
             onThemeChange={setTheme}
-            aria-label={
-              mounted
-                ? isDark
-                  ? "Switch to light theme"
-                  : "Switch to dark theme"
-                : "Toggle theme"
-            }
+            aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"}
             className={cn(
               buttonVariants({ variant: "ghost", size: "icon" }),
               "size-8 rounded-full active:scale-95 [&_svg]:size-4",
