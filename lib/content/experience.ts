@@ -1,0 +1,39 @@
+export type Experience = {
+  id: string
+  company: string
+  role: string
+  location: string
+  /** Rendered as "start - end"; omit `end` for an ongoing role. */
+  period: { start: string; end?: string }
+  logo?: string
+  website?: string
+  isCurrent?: boolean
+}
+
+export const experiences: Experience[] = [
+  {
+    id: "hiretivo",
+    company: "Hiretivo",
+    role: "Founder",
+    location: "Building — Remote",
+    period: { start: "2025" },
+    website: "https://hiretivo.com",
+    isCurrent: true,
+  },
+  {
+    id: "ablespace",
+    company: "Ablespace",
+    role: "Full-stack Developer",
+    location: "Full-time — Remote",
+    period: { start: "2024" },
+    website: "https://ablespace.io",
+    isCurrent: true,
+  },
+  {
+    id: "advisions",
+    company: "Advisions Research",
+    role: "Frontend Developer Intern",
+    location: "Remote",
+    period: { start: "2023", end: "2024" },
+  },
+]
