@@ -18,6 +18,7 @@ export const experiences: Experience[] = [
     location: "Remote",
     period: { start: "Apr 2026" },
     website: "https://hiretivo.com",
+    logo: "/logos/hiretivo.png",
     isCurrent: true,
   },
   {
@@ -27,6 +28,7 @@ export const experiences: Experience[] = [
     location: "Remote",
     period: { start: "Aug 2023", end: "Jun 2026" },
     website: "https://ablespace.io",
+    logo: "/logos/ablespace.svg",
     isCurrent: true,
   },
   {
@@ -35,5 +37,6 @@ export const experiences: Experience[] = [
     role: "Frontend Developer Intern",
     location: "Remote",
     period: { start: "2023", end: "2023" },
+    logo: "/logos/advisions.svg",
   },
 ]
