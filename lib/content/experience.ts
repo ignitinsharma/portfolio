@@ -14,11 +14,20 @@ export const experiences: Experience[] = [
   {
     id: "hiretivo",
     company: "Hiretivo",
-    role: "Founder",
+    role: "Building Hiretivo",
     location: "Remote",
     period: { start: "Apr 2026" },
     website: "https://hiretivo.com",
     logo: "/logos/hiretivo.png",
+    isCurrent: true,
+  },
+  {
+    id: "freelance",
+    company: "Freelance",
+    role: "Freelance Developer",
+    location: "Remote",
+    period: { start: "Jun 2026" },
+    logo: "/logos/freelance.svg",
     isCurrent: true,
   },
   {

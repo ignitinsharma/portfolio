@@ -17,6 +17,19 @@ export type Project = {
  */
 export const projects: Project[] = [
   {
+    slug: "bigbutter",
+    title: "Big Butter",
+    subheading: "AI-powered semantic notes",
+    description:
+      "Semantic note-taking app where AI auto-generates titles, summaries, tags, and buckets for your notes. Features voice input, hybrid search, and full local/offline support with Ollama.",
+    image: "/projects/bigbutter.svg",
+    links: {
+      github: "https://github.com/ignitinsharma/bigbutter",
+    },
+    technologies: ["Next.js", "FastAPI", "PostgreSQL", "pgvector", "OpenAI", "Ollama"],
+    status: "building",
+  },
+  {
     slug: "vareno",
     title: "Vareno",
     subheading: "India's #1 Marketplace Agency",

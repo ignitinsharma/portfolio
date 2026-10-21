@@ -29,6 +29,7 @@
     "nodemailer": "^7.0.11",
     "react": "^19",
     "react-dom": "^19",
+    "resend": "^6.34.1",
     "simple-icons": "^16.28.0",
     "tailwind-merge": "^2.6.0",
     "tailwindcss-animate": "^1.0.7",

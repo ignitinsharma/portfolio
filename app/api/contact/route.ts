@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server"
-import nodemailer from "nodemailer"
+import { Resend } from "resend"
 
 type ContactPayload = {
   email?: string
@@ -33,56 +33,34 @@ export async function POST(request: Request) {
     )
   }
 
-  const host = process.env.SMTP_HOST
-  const port = Number(process.env.SMTP_PORT || 0)
-  const user = process.env.SMTP_USER
-  const pass = process.env.SMTP_PASS
-  const rawFrom = process.env.SMTP_FROM || user
+  const resendApiKey = process.env.RESEND_API_KEY
   const to = process.env.CONTACT_TO || "iamanitinsharma@gmail.com"
   const isDev = process.env.NODE_ENV !== "production"
-  const isPortValid = Number.isFinite(port) && port > 0
 
-  const missing = [
-    !host && "SMTP_HOST",
-    !isPortValid && "SMTP_PORT",
-    !user && "SMTP_USER",
-    !pass && "SMTP_PASS",
-    !rawFrom && "SMTP_FROM",
-  ].filter(Boolean)
-
-  if (missing.length > 0) {
+  if (!resendApiKey) {
     return NextResponse.json(
       {
         error: isDev
-          ? `Email service is not configured: ${missing.join(", ")}.`
+          ? "Email service is not configured: RESEND_API_KEY."
           : "Email service is not configured.",
       },
       { status: 500 }
     )
   }
 
-  const transporter = nodemailer.createTransport({
-    host,
-    port,
-    secure: port === 465,
-    auth: { user, pass },
-  })
+  const resend = new Resend(resendApiKey)
 
   try {
-    if (isDev) {
-      await transporter.verify()
-    }
-    const from = rawFrom && /@/.test(rawFrom) ? rawFrom : user
-    await transporter.sendMail({
-      from,
-      to,
+    await resend.emails.send({
+      from: "Portfolio Contact <onboarding@resend.dev>",
+      to: [to],
       replyTo: email,
       subject: "New portfolio message",
-      text: `From: ${email}\n\n${message}`,
       html: `<p><strong>From:</strong> ${email}</p><p>${message.replace(
         /\n/g,
         "<br />"
       )}</p>`,
+      text: `From: ${email}\n\n${message}`,
     })
     return NextResponse.json({ ok: true })
   } catch (error) {

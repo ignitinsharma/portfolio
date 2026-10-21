@@ -6,8 +6,8 @@ export const profile = {
   /** Rotated by the hero typewriter. */
   roles: [
     "Full Stack Developer",
-    "Founder @ Hiretivo",
-    "GTM Engineer",
+    "Building Hiretivo",
+    "GTM",
   ],
   meta: "India",
   age: 26,
@@ -36,8 +36,8 @@ export const bio: { text: string; strong?: string[] }[] = [
     strong: ["Ablespace", "Hiretivo"],
   },
   {
-    text: "Exploring frontend, full-stack and GTM Engineer roles — go-to-market, growth and product-led engineering where code meets distribution.",
-    strong: ["frontend, full-stack and GTM Engineer", "go-to-market"],
+    text: "Exploring frontend, full-stack and GTM roles — go-to-market, growth and product-led engineering where code meets distribution.",
+    strong: ["frontend, full-stack and GTM", "go-to-market"],
   },
   {
     text: "On the backend I work with Node.js, NestJS, Express, Prisma, PostgreSQL and MongoDB, with a bias toward strong validation and shipping fast.",
