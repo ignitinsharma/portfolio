@@ -6,9 +6,9 @@ export const socialPreviewTitle = "Nitin Sharma | Full Stack Developer & Founder
 export const socialPreviewDescription =
   "Full-stack developer building Hiretivo, with work across React, Next.js, Node.js, and AI-powered products. Three years shipping real product."
 export const socialPreviewImage = {
-  url: `${siteUrl}/images/profile_pic.JPG`,
-  width: 800,
-  height: 800,
+  url: `${siteUrl}${profile.avatar}`,
+  width: 971,
+  height: 888,
   alt: "Nitin Sharma — Full Stack Developer & Founder @ Hiretivo",
 }
 
@@ -30,7 +30,7 @@ export const sectionIds = {
 } as const
 
 export const skillsVenn = {
-  image: "/images/profile_pic.JPG",
+  image: profile.avatar,
   skills: {
     top: "Frontend Architecture",
     left: "Design Systems",

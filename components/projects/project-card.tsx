@@ -30,7 +30,8 @@ function Preview({ project }: { project: Project }) {
         src={project.image}
         alt=""
         width={1200}
-        height={630}
+        height={710}
+        sizes="(min-width: 768px) 340px, calc(100vw - 32px)"
         className={shared}
       />
     )
@@ -71,6 +72,7 @@ export function ProjectCard({ project }: { project: Project }) {
     <div className="group/card relative flex flex-1 flex-col gap-2">
       <a
         href={primaryHref}
+        aria-label={project.title}
         target="_blank"
         rel="noopener noreferrer"
         // `group/media` and not the card's own group: the drift should
@@ -82,7 +84,7 @@ export function ProjectCard({ project }: { project: Project }) {
       </a>
 
       <div className="flex items-center justify-between gap-3">
-        <h3 className="min-w-0 truncate text-[15px] leading-snug font-semibold">
+        <h3 className="min-w-0 text-[15px] leading-snug font-semibold">
           <a
             href={primaryHref}
             target="_blank"
@@ -118,8 +120,7 @@ export function ProjectCard({ project }: { project: Project }) {
         </div>
       </div>
 
-      {/* One line only - the full copy lives on the project page. */}
-      <p className="text-muted-foreground truncate text-[13px] leading-snug">
+      <p className="text-muted-foreground text-[13px] leading-snug">
         {project.description}
       </p>
 

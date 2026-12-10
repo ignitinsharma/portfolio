@@ -1,0 +1,20 @@
+import Image from "next/image"
+
+import { profile } from "@/lib/content/profile"
+
+export function Portrait() {
+  return (
+    <div className="border-border w-fit rounded-[8px] border p-[2.7px] dark:border-neutral-700">
+      <div className="border-border box-border size-14 overflow-hidden rounded-[7px] border bg-neutral-200 p-0.5 select-none sm:size-20 md:size-21 dark:bg-neutral-800">
+        <Image
+          src={profile.avatar}
+          alt={profile.name}
+          width={120}
+          height={120}
+          priority
+          className="box-border size-full rounded-[5px] object-cover"
+        />
+      </div>
+    </div>
+  )
+}

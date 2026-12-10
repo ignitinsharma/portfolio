@@ -13,9 +13,7 @@ export const profile = {
   age: 26,
   location: "India",
   timezone: "Asia/Kolkata",
-  /** Shown by default; the hero switch flips between this and the photo. */
-  avatar: "/images/profile_pic.JPG",
-  avatarPhoto: "/images/profile_pic.JPG",
+  avatar: "/images/my_pic.jpg",
   email: "iamanitinsharma@gmail.com",
   resumeUrl:
     "https://drive.google.com/file/d/1rzydD2R905DRz60E6Mx6ukZKEWTkGsEE/view",
@@ -32,7 +30,7 @@ export const bio: { text: string; strong?: string[] }[] = [
     text: "I'm Nitin Sharma (aka @iamanitinsharma) — a full-stack developer with three years of writing real code across React, Next.js, Node and the whole product stack.",
   },
   {
-    text: "Previously at Ablespace, now building Hiretivo — a high-developer-accessible job platform I'm building solo and sharing the build publicly on X.",
+    text: "I work at Ablespace and am building Hiretivo — a high-developer-accessible job platform I'm building solo and sharing the build publicly on X.",
     strong: ["Ablespace", "Hiretivo"],
   },
   {
