@@ -19,7 +19,8 @@ export const projects: Project[] = [
   {
     slug: "moodbuff",
     title: "Moodbuff",
-    description: "An online store for gym wear and activewear.",
+    description:
+      "A Shopify storefront for gym wear and activewear. Shoppers can browse collections, choose product variants, and add items to their cart. Cashfree handles checkout payments and Shiprocket handles shipping.",
     image: "/projects/moodbuff.webp",
     links: {
       website: "https://moodbuff.com/",
@@ -30,7 +31,8 @@ export const projects: Project[] = [
   {
     slug: "hiretivo",
     title: "Hiretivo",
-    description: "A self-hosted workspace for tailoring resumes and tracking job applications.",
+    description:
+      "A self-hosted job search workspace that turns a reusable career profile into tailored resumes and cover letters. Job seekers can review their fit for a posting, export documents as PDFs, and track applications from draft to offer.",
     image: "/projects/hiretivo.webp",
     links: {
       website: "https://hiretivo.com/",
@@ -42,7 +44,8 @@ export const projects: Project[] = [
   {
     slug: "triveda-naturals",
     title: "Triveda Naturals",
-    description: "A Shopify ecommerce store with Razorpay for payments and Shiprocket for shipping and delivery.",
+    description:
+      "A Shopify storefront where customers can browse the catalog and place orders. Razorpay handles online payments, and Shiprocket supports order fulfilment and delivery.",
     image: "/projects/triveda-naturals.webp",
     links: {
       website: "https://trivedanaturals.com/",
@@ -53,12 +56,14 @@ export const projects: Project[] = [
   {
     slug: "boothops",
     title: "BoothOps",
-    description: "A field operations workspace for election campaigns.",
+    description:
+      "An election campaign workspace for monitoring booth coverage, assigning people and tasks, and tracking issues and activity. Admins manage accounts, permissions, and imports, while leaders coordinate their assigned constituencies. Field workers use a mobile workspace to complete tasks and report issues for their assigned booths.",
     image: "/projects/boothops.webp",
     links: {
       website: "https://boothops-staging-gamma.vercel.app/",
+      github: "https://github.com/ignitinsharma/booth",
     },
-    technologies: [],
+    technologies: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL"],
     status: "live",
   },
   {
@@ -66,7 +71,7 @@ export const projects: Project[] = [
     title: "Vareno",
     subheading: "India's #1 Marketplace Agency",
     description:
-      "Agency site for Vareno — India's marketplace agency, built with a focus on clean information architecture and performance.",
+      "A website for a marketplace agency that helps businesses sell online. It introduces the agency and gives prospective clients a place to learn what it does.",
     image: "/projects/vareno.webp",
     links: {
       website: "https://vareno-git-main-ignitinsharmas-projects.vercel.app/",
@@ -77,7 +82,8 @@ export const projects: Project[] = [
   {
     slug: "keystone",
     title: "Keystone",
-    description: "Browse rentals and manage listings, leases, rent, and maintenance.",
+    description:
+      "A rental marketplace where visitors can filter listings and request property visits. Property managers use a separate workspace to manage units, tenants, and leases, record monthly rent, and track maintenance requests.",
     image: "/projects/keystone.webp",
     links: {
       website: "https://keystone-rust-five.vercel.app",
@@ -89,7 +95,8 @@ export const projects: Project[] = [
   {
     slug: "canopy",
     title: "Canopy Configurator",
-    description: "Customize a tent in 2D and see the design on a 3D model.",
+    description:
+      "A product configurator for applying artwork to eight printable tent panels in 2D and previewing it on a live 3D model. Customers can get a price, download a production PDF, and send their configuration to a demo cart.",
     image: "/projects/canopy.webp",
     links: {
       website: "https://canopy-configurator-zeta.vercel.app",
@@ -103,7 +110,7 @@ export const projects: Project[] = [
     title: "SocialBuzz",
     subheading: "MERN social media app",
     description:
-      "MERN social media app with auth, posts, likes, and follows — full-stack with JWT auth and real-time interactions.",
+      "A MERN social app with account signup and JWT-based sign-in. Members can publish posts, like and comment on them, and follow other users.",
     image: "/projects/socialbuzz.webp",
     links: {
       github: "https://github.com/ignitinsharma/socialbuzz",
@@ -116,7 +123,7 @@ export const projects: Project[] = [
     title: "BumbleBee",
     subheading: "Car rental platform",
     description:
-      "Car rental platform inspired by Zoomcar — search, filter, and booking flows for vehicle rentals.",
+      "A collaborative self-drive car rental demo with vehicle browsing and a signed-in booking flow. I built the vehicle sorting and filters, car detail pages, location selection, and the protected step leading to payment.",
     image: "/projects/bumblebee.webp",
     links: {
       github: "https://github.com/Suneet25/zoomcar-clone",
@@ -129,7 +136,7 @@ export const projects: Project[] = [
     title: "Clothyard",
     subheading: "Shopping experience",
     description:
-      "Shopping experience for casual apparel and accessories — product listing, cart, and checkout flows.",
+      "An apparel storefront demo where shoppers can filter and sort products, sign in, and go from cart to checkout. It also includes an admin area.",
     image: "/projects/clothyard.webp",
     links: {
       github: "https://github.com/PriyanshuPatil/Clotheyard.com",
@@ -142,7 +149,7 @@ export const projects: Project[] = [
     title: "Booking Platform",
     subheading: "Travel booking UI",
     description:
-      "Travel booking UI for hotels, flights, and packages — inspired by Booking.com with rich filtering and search.",
+      "A React travel booking prototype that explores how users search, filter, and browse travel options. It models the discovery experience of an online travel agency.",
     image: "/projects/booking-platform.webp",
     links: {
       github: "https://github.com/ignitinsharma/Booking.com-Clone",
@@ -155,10 +162,11 @@ export const projects: Project[] = [
     title: "Portfolio",
     subheading: "Next.js portfolio",
     description:
-      "Next.js portfolio with responsive UI and dark theme — editorial, personality-first design.",
+      "My developer portfolio presents my work history, selected projects, and technical skills. Visitors can browse a dedicated projects page, see GitHub activity, and use a keyboard-accessible command menu to navigate the site.",
     image: "/projects/portfolio.webp",
     links: {
-      github: "https://github.com/ignitinsharma/portfolio-v2",
+      website: "https://ignitinsharma.vercel.app/",
+      github: "https://github.com/ignitinsharma/portfolio",
     },
     technologies: ["Next.js", "TypeScript", "TailwindCSS"],
     status: "live",
