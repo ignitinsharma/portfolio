@@ -32,13 +32,12 @@ export const projects: Project[] = [
     slug: "hiretivo",
     title: "Hiretivo",
     description:
-      "A self-hosted job search workspace that turns a reusable career profile into tailored resumes and cover letters. Job seekers can review their fit for a posting, export documents as PDFs, and track applications from draft to offer.",
-    image: "/projects/hiretivo.webp",
+      "Hiretivo helps job seekers find roles, tailor a resume to each posting with AI, and track applications on a Kanban board. They can start with a job from the feed or paste a link from another site.",
+    image: "/projects/hiretivo-live.webp",
     links: {
       website: "https://hiretivo.com/",
-      github: "https://github.com/ignitinsharma/hiretivo",
     },
-    technologies: ["Next.js", "PostgreSQL", "Docker"],
+    technologies: ["Next.js", "TypeScript", "PostgreSQL"],
     status: "live",
   },
   {
