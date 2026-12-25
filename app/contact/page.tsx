@@ -9,7 +9,7 @@ import {
 } from "@/lib/content/site"
 
 const description =
-  "Get in touch with Nitin Sharma about full-stack, frontend or GTM roles, freelance work, or anything he has built."
+  "Get in touch with Nitin Sharma about full-stack or frontend roles, freelance work, or anything he has built."
 
 export const metadata: Metadata = {
   title: "Contact",

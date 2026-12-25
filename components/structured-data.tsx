@@ -24,7 +24,7 @@ export default function StructuredData() {
     alternateName: profile.handle,
     jobTitle: profile.title,
     description:
-      "TL;DR: Full-Stack Software Engineer building scalable, production-grade systems at early-stage startups. Experienced in end-to-end ownership, system design, backend services, frontend applications, and taking products from architecture to production.",
+      "Full-stack developer with ~3 years of experience in React, Next.js and Node.js. Currently freelancing and building Hiretivo, an AI resume tailoring tool.",
     url: siteUrl,
     image: `${siteUrl}${profile.avatar}`,
     email: `mailto:${profile.email}`,
@@ -62,7 +62,7 @@ export default function StructuredData() {
         url: siteUrl,
         name: `${profile.name} Portfolio`,
         description:
-          "Portfolio, projects and experience of Nitin Sharma - Full Stack Developer & Founder @ Hiretivo.",
+          "Portfolio, projects and experience of Nitin Sharma - Full Stack Developer · Building Hiretivo.",
         publisher: { "@id": `${siteUrl}/#person` },
       },
     ],

@@ -56,7 +56,7 @@ export const projects: Project[] = [
     slug: "boothops",
     title: "BoothOps",
     description:
-      "An election campaign workspace for monitoring booth coverage, assigning people and tasks, and tracking issues and activity. Admins manage accounts, permissions, and imports, while leaders coordinate their assigned constituencies. Field workers use a mobile workspace to complete tasks and report issues for their assigned booths.",
+      "A field operations platform for coordinating booths, tasks and issues.",
     image: "/projects/boothops.webp",
     links: {
       website: "https://boothops-staging-gamma.vercel.app/",

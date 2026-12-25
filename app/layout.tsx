@@ -49,11 +49,10 @@ export const metadata: Metadata = {
     "India",
     "Nitin Sharma",
     "Hiretivo",
-    "Founder",
+    "AI Resume Tailoring",
     "Ablespace",
     "Next.js Developer",
     "AI Developer",
-    "Best Portfolio",
     "Minimalist Portfolio",
     "Nitin Sharma Portfolio",
     "Developer Portfolio",
@@ -167,7 +166,7 @@ export default function RootLayout({
             <MotionProvider>
               <UiFeedbackProvider>
                 <LenisSmoothScroll />
-                <UserCursor name="Nitin" />
+                <UserCursor showLabel={false} />
                 <SiteShell>{children}</SiteShell>
               </UiFeedbackProvider>
             </MotionProvider>

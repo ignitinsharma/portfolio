@@ -7,7 +7,6 @@ export const profile = {
   roles: [
     "Full Stack Developer",
     "Building Hiretivo",
-    "GTM",
   ],
   meta: "India",
   age: 26,
@@ -18,7 +17,7 @@ export const profile = {
   resumeUrl:
     "https://drive.google.com/file/d/1rzydD2R905DRz60E6Mx6ukZKEWTkGsEE/view",
   calendlyUrl: "https://cal.com/ignitinsharma/15min",
-  availability: "Open to Full Stack, Frontend & GTM roles",
+  availability: "Open to Full Stack & Frontend roles",
 } as const
 
 /**
@@ -27,19 +26,19 @@ export const profile = {
  */
 export const bio: { text: string; strong?: string[] }[] = [
   {
-    text: "I'm Nitin Sharma (aka @iamanitinsharma) — a full-stack developer with three years of writing real code across React, Next.js, Node and the whole product stack.",
+    text: "I'm Nitin Sharma, a full-stack developer with ~3 years of experience in React, Next.js and Node.js.",
   },
   {
-    text: "I work at Ablespace and am building Hiretivo — a high-developer-accessible job platform I'm building solo and sharing the build publicly on X.",
-    strong: ["Ablespace", "Hiretivo"],
+    text: "Currently freelancing and building Hiretivo, an AI resume tailoring tool.",
+    strong: ["freelancing", "Hiretivo"],
   },
   {
-    text: "Exploring frontend, full-stack and GTM roles — go-to-market, growth and product-led engineering where code meets distribution.",
-    strong: ["frontend, full-stack and GTM", "go-to-market"],
+    text: "Open to full-stack and frontend roles where I can build AI-powered products.",
+    strong: ["full-stack and frontend", "AI-powered products"],
   },
   {
-    text: "On the backend I work with Node.js, NestJS, Express, Prisma, PostgreSQL and MongoDB, with a bias toward strong validation and shipping fast.",
-    strong: ["Node.js, NestJS, Express, Prisma, PostgreSQL and MongoDB"],
+    text: "On the backend I work with Node.js, NestJS, FastAPI, PostgreSQL and MongoDB.",
+    strong: ["Node.js, NestJS, FastAPI, PostgreSQL and MongoDB"],
   },
 ]
 

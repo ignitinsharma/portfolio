@@ -35,10 +35,10 @@ export const experiences: Experience[] = [
     company: "Ablespace",
     role: "Full-stack Developer",
     location: "Remote",
-    period: { start: "Aug 2023" },
+    period: { start: "Aug 2023", end: "Jul 2026" },
     website: "https://ablespace.io",
     logo: "/logos/ablespace.svg",
-    isCurrent: true,
+    isCurrent: false,
   },
   {
     id: "advisions",

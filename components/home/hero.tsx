@@ -1,6 +1,6 @@
 import { Mail, Video } from "lucide-react"
 
-import { Portrait } from "@/components/home/portrait"
+import { AvatarSwitch } from "@/components/home/avatar-switch"
 import { MagneticButton } from "@/components/common/magnetic-button"
 import { RoleCycle } from "@/components/home/role-cycle"
 import { profile } from "@/lib/content/profile"
@@ -13,9 +13,13 @@ export function Hero() {
   return (
     <header className="flex w-full items-start">
       <div className="p-3 sm:p-4">
-        <Portrait />
+        <AvatarSwitch />
       </div>
 
+      {/* Same top padding as the portrait's box, so the first line of
+          text sits on the portrait's top edge instead of centring
+          against it - the avatar column is taller now that it carries
+          the switch beneath the image. */}
       <div className="flex min-w-0 flex-1 flex-col gap-0 pt-3 sm:pt-4">
         <h1 className="text-xl font-medium text-neutral-700 md:text-2xl dark:text-neutral-50">
           {profile.name}

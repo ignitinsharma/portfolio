@@ -1,5 +1,4 @@
 import { HatchRule } from "@/components/layout/rules"
-import { DotField } from "@/components/layout/dot-field"
 import { footer } from "@/lib/content/site"
 
 export function Footer() {
@@ -21,7 +20,6 @@ export function Footer() {
         </p>
       </div>
       <HatchRule />
-      <DotField className="h-28 min-h-20 sm:h-32" />
     </footer>
   )
 }

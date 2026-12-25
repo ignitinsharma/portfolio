@@ -2,14 +2,14 @@ import { profile } from "./profile"
 
 export const siteUrl = "https://ignitinsharma.vercel.app"
 
-export const socialPreviewTitle = "Nitin Sharma | Full Stack Developer & Founder"
+export const socialPreviewTitle = "Nitin Sharma | Full Stack Developer · Building Hiretivo"
 export const socialPreviewDescription =
-  "Full-stack developer building Hiretivo, with work across React, Next.js, Node.js, and AI-powered products. Three years shipping real product."
+  "Full-stack developer with ~3 years of experience in React, Next.js and Node.js. Currently freelancing and building Hiretivo, an AI resume tailoring tool."
 export const socialPreviewImage = {
   url: `${siteUrl}${profile.avatar}`,
   width: 971,
   height: 888,
-  alt: "Nitin Sharma — Full Stack Developer & Founder @ Hiretivo",
+  alt: "Nitin Sharma — Full Stack Developer · Building Hiretivo",
 }
 
 export const navLinks = [
@@ -28,16 +28,6 @@ export const sectionIds = {
   achievements: "achievements",
   contact: "contact",
 } as const
-
-export const skillsVenn = {
-  image: profile.avatar,
-  skills: {
-    top: "Frontend Architecture",
-    left: "Design Systems",
-    right: "Growth & GTM",
-    bottom: "Product Thinking\n& User Research",
-  },
-}
 
 export const footer = {
   text: "Designed and developed by",
