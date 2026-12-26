@@ -82,13 +82,12 @@
 }
 
 .invitation, .trigger[aria-expanded="true"] {
-  font-family: "Times New Roman", Times, serif;
   letter-spacing: -0.012em;
   font-weight: 400;
 }
 
 .invitation {
-  font-size: clamp(26px, 5vw, 33px);
+  font-size: clamp(20px, 4vw, 24px);
   line-height: 1.15;
 }
 
